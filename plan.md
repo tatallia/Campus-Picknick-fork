@@ -11,3 +11,5 @@
 - Singen
 ## Mitbringen
 - Picknickdecke
+- Einweggeschirr
+- Musikbox
